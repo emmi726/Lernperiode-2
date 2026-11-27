@@ -59,14 +59,20 @@ Heute habe ich weiter an meinem Projekt Outfit Planner gearbeitet. Ich habe die 
 Heute habe ich an meinem Projekt «Outfit Planner» weitergearbeitet. Ich habe die Auswahlen 10, 11, 12 und 13 programmiert. Bei Auswahl 10 kann man jetzt alle gespeicherten Favoriten anzeigen lassen. Bei Auswahl 11 sieht man den Verlauf von allen Outfits, die man bisher erstellt hat. Bei Auswahl 12 kann man das zuletzt erstellte Outfit nochmals anschauen. Zusätzlich habe ich bei Auswahl 13 eine Statistik erstellt, die zeigt, wie viele Kleidungsstücke, Outfits und Favoriten gespeichert wurden. Dabei habe ich vor allem mit Listen, for-Schleifen, if-Abfragen und Count gearbeitet.
 
 ## 27.11.2026
-- [ ] Outfit Planner: Hilfe und Informationen (Auswahl 14).Eine Anleitung für den Outfit Planner erstellen. Alle Funktionen kurz erklären und dem Benutzer zeigen, wie das Programm funktioniert. Die Informationen übersichtlich anzeigen.
+- [X] Outfit Planner: Outfit-Statistik anzeigen (Auswahl 13).Die Anzahl der gespeicherten Oberteile, Hosen und Schuhe mit Count zählen. Danach die Gesamtzahl aller Kleidungsstücke berechnen. Zusätzlich anzeigen, wie viele Outfits erstellt und wie viele Favoriten gespeichert wurden. Am Schluss die Statistik testen und mögliche Fehler beheben.
+- [X] Outfit Planner: Hilfe und Informationen (Auswahl 14).Eine Anleitung für den Outfit Planner erstellen. Alle Funktionen kurz erklären und dem Benutzer zeigen, wie das Programm funktioniert. Die Informationen übersichtlich anzeigen.
+- [X] Outfit Planner: Programm beenden (Auswahl 15) und testen. Eine Abschiedsnachricht anzeigen, wenn der Benutzer 15 auswählt. Das Programm danach beenden. Alle 15 Funktionen nochmals testen und mögliche Fehler verbessern.
+- [ ] Modul 162: Offene Aufgaben bearbeiten. Ich habe mich mit den Beziehungen zwischen Entitäten beschäftigt und die Unterschiede zwischen Assoziation, Aggregation und Komposition angeschaut. Ausserdem habe ich versucht, offene Aufgaben nachzuholen und meine Lösungen zu kontrollieren.
 
-- [ ] Outfit Planner: Programm beenden (Auswahl 15) und testen. Eine Abschiedsnachricht anzeigen, wenn der Benutzer 15 auswählt. Das Programm danach beenden. Alle 15 Funktionen nochmals testen und mögliche Fehler verbessern.
+## Zusammenfassung
+Heute habe ich an meinem Projekt «Outfit Planner» weitergearbeitet und die letzten drei Arbeitspakete erledigt. Bei Auswahl 13 habe ich eine Statistik programmiert, die anzeigt, wie viele Kleidungsstücke, Outfits und Favoriten gespeichert wurden. Bei Auswahl 14 habe ich eine Hilfe erstellt, bei der alle Funktionen des Programms erklärt werden. Bei Auswahl 15 habe ich programmiert, dass das Programm mit einer Abschiedsnachricht beendet wird. Danach habe ich noch an den Aufgaben für das Modul 162 weitergearbeitet, da ich dort etwas im Rückstand bin.
 
+## 4.12.2026
 - [ ] Neues Projekt: Notenrechner planen. Ein neues C#-Projekt erstellen, das etwas schwieriger ist als der Outfit Planner. Einen Notenrechner programmieren, bei dem man verschiedene Schulfächer und mehrere Noten eingeben kann. Überlegen, wie man die Noten in Listen speichern und den Durchschnitt berechnen kann.
+- [ ] Notenrechner: Neues Projekt erstellen und Hauptmenü programmieren. Ein neues C#-Konsolenprojekt in Visual Studio erstellen. Ein Hauptmenü mit mindestens sechs Funktionen planen und programmieren. Eine while-Schleife einbauen, damit das Menü nach jeder Auswahl wieder erscheint.
+- [ ] Notenrechner: Schulfächer und Noten hinzufügen. Den Benutzer ein Schulfach und mehrere Noten eingeben lassen. Die Fächer und Noten in Listen speichern. Mit einer for-Schleife ermöglichen, dass mehrere Noten nacheinander eingegeben werden können.
+- [ ] Notenrechner: Notendurchschnitt berechnen. Alle eingegebenen Noten zusammenzählen und durch die Anzahl der Noten teilen. Den Durchschnitt auf zwei Dezimalstellen runden und anzeigen. Falls noch keine Noten vorhanden sind, eine Meldung ausgeben.
 
-- [ ] Neues Projekt: Notenrechner mit ersten Funktionen programmieren. Ein Hauptmenü mit einer while-Schleife erstellen. Den Benutzer ein Schulfach und mehrere Noten eingeben lassen. Die Noten in Listen speichern und den Durchschnitt mit einer for-Schleife berechnen. Das Ergebnis auf zwei Dezimalstellen runden und anzeigen. Die Funktionen testen.
-  
 
 
 
