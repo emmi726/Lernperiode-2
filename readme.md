@@ -73,6 +73,13 @@ Heute habe ich an meinem Projekt «Outfit Planner» weitergearbeitet und die let
 - [ ] Escape Room: Gegenstände sammeln und Inventar erstellen. Einen Schlüssel und weitere Gegenstände im Schlafzimmer verstecken. Programmieren, dass man die Gegenstände durch Anklicken einsammeln kann. Ein Inventar erstellen, in dem alle gesammelten Gegenstände angezeigt werden.
 - [ ] Escape Room: Erstes Rätsel und verschlossene Tür programmieren. Eine verschlossene Tür erstellen, die sich nur mit dem richtigen Schlüssel öffnen lässt. Mit JavaScript überprüfen, ob der Spieler den Schlüssel besitzt. Wenn der Schlüssel vorhanden ist, öffnet sich die für und der Spieler gelangt in den nächsten Raum. Anschliessend alle Funktionen testen und mögliche Fehler verbessern.
 
+## Zusammenfassung
+
+## 11.12.2026
+- [ ] Escape Room: Startknopf funktionsfähig machen. Mit JavaScript programmieren, dass der Spieler beim Klicken auf «Spiel starten» eine kurze Geschichte angezeigt bekommt. Danach soll der Startbildschirm verschwinden und das erste Zimmer erscheinen. Die Funktion testen.
+- [ ] Escape Room: Erstes Schlafzimmer gestalten. Ein geheimnisvolles Schlafzimmer mit HTML und CSS erstellen. Ein Hintergrundbild einfügen und eine verschlossene Tür, einen Schrank und einen Schreibtisch hinzufügen. Die Gegenstände so platzieren, dass sie wie in einem richtigen Escape Room aussehen.
+- [ ] Escape Room: Gegenstände anklickbar machen. Mit JavaScript programmieren, dass man die Tür, den Schrank und den Schreibtisch anklicken kann. Beim Anklicken soll eine passende Nachricht erscheinen. Zum Beispiel soll beim Schrank stehen, dass sich darin ein Schlüssel befinden könnte.
+- [ ] Escape Room: Schlüssel suchen und Inventar erstellen. Einen Schlüssel im Schlafzimmer verstecken. Programmieren, dass der Spieler den Schlüssel durch Anklicken einsammeln kann. Eine Liste für das Inventar erstellen und den gefundenen Schlüssel darin anzeigen. Anschliessend die Funktionen testen und mögliche Fehler beheben.
 
 
 
