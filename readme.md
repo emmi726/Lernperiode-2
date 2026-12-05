@@ -74,6 +74,7 @@ Heute habe ich an meinem Projekt «Outfit Planner» weitergearbeitet und die let
 - [ ] Escape Room: Erstes Rätsel und verschlossene Tür programmieren. Eine verschlossene Tür erstellen, die sich nur mit dem richtigen Schlüssel öffnen lässt. Mit JavaScript überprüfen, ob der Spieler den Schlüssel besitzt. Wenn der Schlüssel vorhanden ist, öffnet sich die für und der Spieler gelangt in den nächsten Raum. Anschliessend alle Funktionen testen und mögliche Fehler verbessern.
 
 ## Zusammenfassung
+Heute habe ich bei Modul 162 das Portfolio fertig erstellt, denn ich hatte es noch nicht fertig und das auch als Prüfung bewertet wird und ein neues Projekt gestartet, das mir interessiert und ich auch dazu etwas neues lernen kann. Beispielsweise wie man mit HTML, CSS und JavaScript ein Spiel erstellen kann als Webseite. Bis jetzt habe ich mit der Startseite angefangen meines Escape Rooms Spiel. Mit dem kann man auf ein Knopf drücken und der Spiel startet aber im Spiel muss ich dann die Räume und Hindernisse noch einfügen. 
 
 ## 11.12.2026
 - [ ] Escape Room: Startknopf funktionsfähig machen. Mit JavaScript programmieren, dass der Spieler beim Klicken auf «Spiel starten» eine kurze Geschichte angezeigt bekommt. Danach soll der Startbildschirm verschwinden und das erste Zimmer erscheinen. Die Funktion testen.
