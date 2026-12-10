@@ -70,7 +70,7 @@ Heute habe ich an meinem Projekt «Outfit Planner» weitergearbeitet und die let
 ## 4.12.2026
 - [X] Escape Room: Neues Projekt erstellen und Hauptmenü gestalten.Ein neues Projekt in Visual Studio Code erstellen. Drei Dateien mit HTML, CSS und JavaScript anlegen. Einen Startbildschirm mit dem Titel «The Final Exit» und einem Startknopf gestalten. Den Knopf so programmieren, dass das Spiel gestartet werden kann.
 - [X] Escape Room: Ersten Raum erstellen. Ein geheimnisvolles Schlafzimmer mit einer Tür, einem Schrank und einem Schreibtisch gestalten. Ein passendes Hintergrundbild einfügen. Die Gegenstände so programmieren, dass der Spieler sie anklicken und untersuchen kann.
-- [ ] Escape Room: Gegenstände sammeln und Inventar erstellen. Einen Schlüssel und weitere Gegenstände im Schlafzimmer verstecken. Programmieren, dass man die Gegenstände durch Anklicken einsammeln kann. Ein Inventar erstellen, in dem alle gesammelten Gegenstände angezeigt werden.
+- [X] Escape Room: Gegenstände sammeln und Inventar erstellen. Einen Schlüssel und weitere Gegenstände im Schlafzimmer verstecken. Programmieren, dass man die Gegenstände durch Anklicken einsammeln kann. Ein Inventar erstellen, in dem alle gesammelten Gegenstände angezeigt werden.
 - [ ] Escape Room: Erstes Rätsel und verschlossene Tür programmieren. Eine verschlossene Tür erstellen, die sich nur mit dem richtigen Schlüssel öffnen lässt. Mit JavaScript überprüfen, ob der Spieler den Schlüssel besitzt. Wenn der Schlüssel vorhanden ist, öffnet sich die für und der Spieler gelangt in den nächsten Raum. Anschliessend alle Funktionen testen und mögliche Fehler verbessern.
 
 ## Zusammenfassung
