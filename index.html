@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <title>Escape Room - The Final Exit</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div id="startbildschirm">
+        <h1>THE FINAL EXIT</h1>
+
+        <p>
+            Du wachst in einem dunklen Zimmer auf.
+            Die Tür ist verschlossen.
+            Kannst du entkommen?
+        </p>
+
+        <button onclick="spielStarten()">
+            SPIEL STARTEN
+        </button>
+    </div>
+
+    <div id="schlafzimmer">
+        <h2>Das geheimnisvolle Schlafzimmer</h2>
+
+        <p>
+            Du befindest dich in einem dunklen Schlafzimmer.
+            Vor dir stehen ein Schrank und ein Schreibtisch.
+            Die Tür ist verschlossen.
+        </p>
+
+        <button onclick="schrankUntersuchen()">Schrank untersuchen</button>
+        <button onclick="tischUntersuchen()">Schreibtisch untersuchen</button>
+        <button onclick="tuerUntersuchen()">Tür untersuchen</button>
+        
+    <div id="inventarBereich">
+        <h3>Mein Inventar</h3>
+        <p id="inventarText">Dein Inventar ist noch leer.</p>
+    </div>
+    </div>
+   
+
+    <script src="script.js"></script>
+
+</body>
+</html>

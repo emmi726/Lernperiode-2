@@ -1,0 +1,50 @@
+body {
+    background-color:#161616;
+    color:white;
+    text-align: center;
+    font-family: Arial;
+    padding-top: 100px;
+}
+
+h1{
+    color: darkred;
+    font-size: 50px;
+}
+
+p{
+    font-size: 20px;  
+}
+
+button {
+    background-color: darkred;
+    color: white;
+    padding: 15px 30px;
+    font-size: 20px;
+    border: none;
+    cursor: pointer;
+}
+#schlafzimmer {
+    display: none;
+    background-color: #292929;
+    background-image: url("schlafzimmer.png");
+    background-size: cover;
+    background-position: center;
+
+    padding: 30px;
+    margin: 30px;
+    border: 2px solid darkred;
+    min-height: 400px;
+}
+#schlafzimmer h2,
+#schlafzimmer p {
+    background-color: rgba(0, 0, 0, 0.6);
+    padding: 10px;
+}
+#inventarBereich{
+    background-color:rgba(0, 0, 0, 0.8);
+    color: white;
+    padding: 15px;
+    margin-top: 30px;
+    border: 2px solid darkred;
+    border-radius: 10px;
+}
