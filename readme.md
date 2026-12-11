@@ -77,20 +77,21 @@ Heute habe ich bei Modul 162 das Portfolio fertig erstellt, denn ich hatte es no
 
 ## 11.12.2026
 - [X] Arbeitspaket 1: Kleidungsstücke dauerhaft speichern. Lernen, wie man mit `File.WriteAllLines()` die gespeicherten Kleidungsstücke in einer Textdatei speichern kann. Für Oberteile, Hosen und Schuhe jeweils eine eigene Datei erstellen. Die Daten speichern und überprüfen, ob die Dateien richtig erstellt werden.
-
-- [ ] Arbeitspaket 2: Gespeicherte Kleidungsstücke wieder laden. Mit `File.ReadAllLines()` die Kleidungsstücke beim Starten des Programms automatisch laden. Die eingelesenen Daten wieder in die richtigen Listen einfügen. Überprüfen, ob die Kleidungsstücke auch nach dem Schliessen und Neustarten des Programms vorhanden sind.
-
+- [X] Arbeitspaket 2: Gespeicherte Kleidungsstücke wieder laden. Mit `File.ReadAllLines()` die Kleidungsstücke beim Starten des Programms automatisch laden. Die eingelesenen Daten wieder in die richtigen Listen einfügen. Überprüfen, ob die Kleidungsstücke auch nach dem Schliessen und Neustarten des Programms vorhanden sind.
 - [ ] Arbeitspaket 3: Outfits und Favoriten dauerhaft speichern. Die erstellten Outfits und Favoriten ebenfalls in Textdateien speichern. Dafür die Listen `outfitVerlauf` und `favoriten` verwenden. Die Daten beim Starten automatisch laden und testen, ob die Outfits und Favoriten nach einem Neustart noch vorhanden sind.
-
 - [ ] Arbeitspaket 4: Kleidungsstücke bearbeiten und löschen. Eine neue Funktion programmieren, mit der man gespeicherte Kleidungsstücke ändern oder löschen kann. Dafür `RemoveAt()` und die Listen verwenden. Den Benutzer ein Kleidungsstück auswählen lassen und die Änderung anschliessend in der Textdatei speichern.
+      
+## Zusammenfassung
+Heute habe ich gemerkt, dass das Escape Room auf HTML, CSS und Java viel zu fortgeschritten ist und das ich deshalb mein OUTFIT PLANNER nochmals verbessert habe. Jetzt kann zum Beispiel ein Kunde, das abspeichern was er will und es kommt dann direkt beim öffnen dieser App, das gespeicherte wieder hervor. Somit habe ich es mit File.WriteAllLines programmiert und auch mit File.Exists.
 
-- [ ] Arbeitspaket 5: Fehler bei Benutzereingaben verhindern. Mit `int.TryParse()` überprüfen, ob der Benutzer eine gültige Zahl eingibt. Verhindern, dass das Programm bei falschen Eingaben abstürzt. Auch kontrollieren, ob eine ausgewählte Nummer in der Liste vorhanden ist. Verschiedene falsche Eingaben testen.
+## 18.11.2026
+- [ ] Arbeitspaket 1: Fehler bei Benutzereingaben verhindern. Mit `int.TryParse()` überprüfen, ob der Benutzer eine gültige Zahl eingibt. Verhindern, dass das Programm bei falschen Eingaben abstürzt. Auch kontrollieren, ob eine ausgewählte Nummer in der Liste vorhanden ist. Verschiedene falsche Eingaben testen.
 
-- [ ] Arbeitspaket 6: Eigene Methoden erstellen. Lernen, wie man mit `static void` eigene Methoden programmiert. Wiederholte Programmteile, zum Beispiel das Anzeigen von Kleidungsstücken oder das Speichern von Daten, in eigene Methoden aufteilen. Die Methoden im Hauptprogramm aufrufen und testen.
+- [ ] Arbeitspaket 2: Eigene Methoden erstellen. Lernen, wie man mit `static void` eigene Methoden programmiert. Wiederholte Programmteile, zum Beispiel das Anzeigen von Kleidungsstücken oder das Speichern von Daten, in eigene Methoden aufteilen. Die Methoden im Hauptprogramm aufrufen und testen.
 
-- [ ] Arbeitspaket 7: Kleidungsstücke mit zusätzlichen Informationen speichern. Ein `Dictionary` kennenlernen und damit Kleidungsstücke mit zusätzlichen Informationen wie Farbe oder Style verbinden. Die gespeicherten Informationen anzeigen und nach bestimmten Eigenschaften suchen. Die neuen Funktionen mit mehreren Kleidungsstücken testen.
+- [ ] Arbeitspaket 3: Kleidungsstücke mit zusätzlichen Informationen speichern. Ein `Dictionary` kennenlernen und damit Kleidungsstücke mit zusätzlichen Informationen wie Farbe oder Style verbinden. Die gespeicherten Informationen anzeigen und nach bestimmten Eigenschaften suchen. Die neuen Funktionen mit mehreren Kleidungsstücken testen.
 
-- [ ] Arbeitspaket 8: Outfit Planner verbessern und vollständig testen. Alle neuen Funktionen miteinander verbinden und den gesamten Outfit Planner testen. Mehrere Kleidungsstücke und Outfits erstellen, speichern und wieder laden. Fehler beheben, den Code übersichtlicher gestalten und kontrollieren, ob die gespeicherten Daten nach einem Neustart noch vorhanden sind.
+- [ ] Arbeitspaket 4: Outfit Planner verbessern und vollständig testen. Alle neuen Funktionen miteinander verbinden und den gesamten Outfit Planner testen. Mehrere Kleidungsstücke und Outfits erstellen, speichern und wieder laden. Fehler beheben, den Code übersichtlicher gestalten und kontrollieren, ob die gespeicherten Daten nach einem Neustart noch vorhanden sind.
 
 
 
