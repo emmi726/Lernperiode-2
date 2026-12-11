@@ -76,11 +76,21 @@ Heute habe ich an meinem Projekt «Outfit Planner» weitergearbeitet und die let
 Heute habe ich bei Modul 162 das Portfolio fertig erstellt, denn ich hatte es noch nicht fertig und das auch als Prüfung bewertet wird und ein neues Projekt gestartet, das mir interessiert und ich auch dazu etwas neues lernen kann. Beispielsweise wie man mit HTML, CSS und JavaScript ein Spiel erstellen kann als Webseite. Bis jetzt habe ich mit der Startseite angefangen meines Escape Rooms Spiel. Mit dem kann man auf ein Knopf drücken und der Spiel startet aber im Spiel muss ich dann die Räume und Hindernisse noch einfügen. 
 
 ## 11.12.2026
-- [ ] Escape Room: Startknopf funktionsfähig machen. Mit JavaScript programmieren, dass der Spieler beim Klicken auf «Spiel starten» eine kurze Geschichte angezeigt bekommt. Danach soll der Startbildschirm verschwinden und das erste Zimmer erscheinen. Die Funktion testen.
-- [ ] Escape Room: Erstes Schlafzimmer gestalten. Ein geheimnisvolles Schlafzimmer mit HTML und CSS erstellen. Ein Hintergrundbild einfügen und eine verschlossene Tür, einen Schrank und einen Schreibtisch hinzufügen. Die Gegenstände so platzieren, dass sie wie in einem richtigen Escape Room aussehen.
-- [ ] Escape Room: Gegenstände anklickbar machen. Mit JavaScript programmieren, dass man die Tür, den Schrank und den Schreibtisch anklicken kann. Beim Anklicken soll eine passende Nachricht erscheinen. Zum Beispiel soll beim Schrank stehen, dass sich darin ein Schlüssel befinden könnte.
-- [ ] Escape Room: Schlüssel suchen und Inventar erstellen. Einen Schlüssel im Schlafzimmer verstecken. Programmieren, dass der Spieler den Schlüssel durch Anklicken einsammeln kann. Eine Liste für das Inventar erstellen und den gefundenen Schlüssel darin anzeigen. Anschliessend die Funktionen testen und mögliche Fehler beheben.
-- [ ] Escape Room: Erstes Rätsel und verschlossene Tür programmieren. Eine verschlossene Tür erstellen, die sich nur mit dem richtigen Schlüssel öffnen lässt. Mit JavaScript überprüfen, ob der Spieler den Schlüssel besitzt. Wenn der Schlüssel vorhanden ist, öffnet sich die für und der Spieler gelangt in den nächsten Raum. Anschliessend alle Funktionen testen und mögliche Fehler verbessern.
+- [X] Arbeitspaket 1: Kleidungsstücke dauerhaft speichern. Lernen, wie man mit `File.WriteAllLines()` die gespeicherten Kleidungsstücke in einer Textdatei speichern kann. Für Oberteile, Hosen und Schuhe jeweils eine eigene Datei erstellen. Die Daten speichern und überprüfen, ob die Dateien richtig erstellt werden.
+
+- [ ] Arbeitspaket 2: Gespeicherte Kleidungsstücke wieder laden. Mit `File.ReadAllLines()` die Kleidungsstücke beim Starten des Programms automatisch laden. Die eingelesenen Daten wieder in die richtigen Listen einfügen. Überprüfen, ob die Kleidungsstücke auch nach dem Schliessen und Neustarten des Programms vorhanden sind.
+
+- [ ] Arbeitspaket 3: Outfits und Favoriten dauerhaft speichern. Die erstellten Outfits und Favoriten ebenfalls in Textdateien speichern. Dafür die Listen `outfitVerlauf` und `favoriten` verwenden. Die Daten beim Starten automatisch laden und testen, ob die Outfits und Favoriten nach einem Neustart noch vorhanden sind.
+
+- [ ] Arbeitspaket 4: Kleidungsstücke bearbeiten und löschen. Eine neue Funktion programmieren, mit der man gespeicherte Kleidungsstücke ändern oder löschen kann. Dafür `RemoveAt()` und die Listen verwenden. Den Benutzer ein Kleidungsstück auswählen lassen und die Änderung anschliessend in der Textdatei speichern.
+
+- [ ] Arbeitspaket 5: Fehler bei Benutzereingaben verhindern. Mit `int.TryParse()` überprüfen, ob der Benutzer eine gültige Zahl eingibt. Verhindern, dass das Programm bei falschen Eingaben abstürzt. Auch kontrollieren, ob eine ausgewählte Nummer in der Liste vorhanden ist. Verschiedene falsche Eingaben testen.
+
+- [ ] Arbeitspaket 6: Eigene Methoden erstellen. Lernen, wie man mit `static void` eigene Methoden programmiert. Wiederholte Programmteile, zum Beispiel das Anzeigen von Kleidungsstücken oder das Speichern von Daten, in eigene Methoden aufteilen. Die Methoden im Hauptprogramm aufrufen und testen.
+
+- [ ] Arbeitspaket 7: Kleidungsstücke mit zusätzlichen Informationen speichern. Ein `Dictionary` kennenlernen und damit Kleidungsstücke mit zusätzlichen Informationen wie Farbe oder Style verbinden. Die gespeicherten Informationen anzeigen und nach bestimmten Eigenschaften suchen. Die neuen Funktionen mit mehreren Kleidungsstücken testen.
+
+- [ ] Arbeitspaket 8: Outfit Planner verbessern und vollständig testen. Alle neuen Funktionen miteinander verbinden und den gesamten Outfit Planner testen. Mehrere Kleidungsstücke und Outfits erstellen, speichern und wieder laden. Fehler beheben, den Code übersichtlicher gestalten und kontrollieren, ob die gespeicherten Daten nach einem Neustart noch vorhanden sind.
 
 
 
