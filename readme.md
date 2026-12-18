@@ -85,7 +85,7 @@ Heute habe ich bei Modul 162 das Portfolio fertig erstellt, denn ich hatte es no
 Heute habe ich gemerkt, dass das Escape Room auf HTML, CSS und Java viel zu fortgeschritten ist und das ich deshalb mein OUTFIT PLANNER nochmals verbessert habe. Jetzt kann zum Beispiel ein Kunde, das abspeichern was er will und es kommt dann direkt beim öffnen dieser App, das gespeicherte wieder hervor. Somit habe ich es mit File.WriteAllLines programmiert und auch mit File.Exists.
 
 ## 18.11.2026
-- [ ] Arbeitspaket 1: Fehler bei Benutzereingaben verhindern. Mit `int.TryParse()` überprüfen, ob der Benutzer eine gültige Zahl eingibt. Verhindern, dass das Programm bei falschen Eingaben abstürzt. Auch kontrollieren, ob eine ausgewählte Nummer in der Liste vorhanden ist. Verschiedene falsche Eingaben testen.
+- [X] Arbeitspaket 1: Fehler bei Benutzereingaben verhindern. Mit `int.TryParse()` überprüfen, ob der Benutzer eine gültige Zahl eingibt. Verhindern, dass das Programm bei falschen Eingaben abstürzt. Auch kontrollieren, ob eine ausgewählte Nummer in der Liste vorhanden ist. Verschiedene falsche Eingaben testen.
 
 - [ ] Arbeitspaket 2: Eigene Methoden erstellen. Lernen, wie man mit `static void` eigene Methoden programmiert. Wiederholte Programmteile, zum Beispiel das Anzeigen von Kleidungsstücken oder das Speichern von Daten, in eigene Methoden aufteilen. Die Methoden im Hauptprogramm aufrufen und testen.
 
