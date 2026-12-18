@@ -87,7 +87,7 @@ Heute habe ich gemerkt, dass das Escape Room auf HTML, CSS und Java viel zu fort
 ## 18.11.2026
 - [X] Arbeitspaket 1: Fehler bei Benutzereingaben verhindern. Mit `int.TryParse()` überprüfen, ob der Benutzer eine gültige Zahl eingibt. Verhindern, dass das Programm bei falschen Eingaben abstürzt. Auch kontrollieren, ob eine ausgewählte Nummer in der Liste vorhanden ist. Verschiedene falsche Eingaben testen.
 
-- [ ] Arbeitspaket 2: Eigene Methoden erstellen. Lernen, wie man mit `static void` eigene Methoden programmiert. Wiederholte Programmteile, zum Beispiel das Anzeigen von Kleidungsstücken oder das Speichern von Daten, in eigene Methoden aufteilen. Die Methoden im Hauptprogramm aufrufen und testen.
+- [X] Arbeitspaket 2: Eigene Methoden erstellen. Lernen, wie man mit `static void` eigene Methoden programmiert. Wiederholte Programmteile, zum Beispiel das Anzeigen von Kleidungsstücken oder das Speichern von Daten, in eigene Methoden aufteilen. Die Methoden im Hauptprogramm aufrufen und testen.
 
 - [ ] Arbeitspaket 3: Kleidungsstücke mit zusätzlichen Informationen speichern. Ein `Dictionary` kennenlernen und damit Kleidungsstücke mit zusätzlichen Informationen wie Farbe oder Style verbinden. Die gespeicherten Informationen anzeigen und nach bestimmten Eigenschaften suchen. Die neuen Funktionen mit mehreren Kleidungsstücken testen.
 
