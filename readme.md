@@ -89,9 +89,9 @@ Heute habe ich gemerkt, dass das Escape Room auf HTML, CSS und Java viel zu fort
 
 - [X] Arbeitspaket 2: Eigene Methoden erstellen. Lernen, wie man mit `static void` eigene Methoden programmiert. Wiederholte Programmteile, zum Beispiel das Anzeigen von Kleidungsstücken oder das Speichern von Daten, in eigene Methoden aufteilen. Die Methoden im Hauptprogramm aufrufen und testen.
 
-- [ ] Arbeitspaket 3: Kleidungsstücke mit zusätzlichen Informationen speichern. Ein `Dictionary` kennenlernen und damit Kleidungsstücke mit zusätzlichen Informationen wie Farbe oder Style verbinden. Die gespeicherten Informationen anzeigen und nach bestimmten Eigenschaften suchen. Die neuen Funktionen mit mehreren Kleidungsstücken testen.
+- [X] Arbeitspaket 3: Kleidungsstücke mit zusätzlichen Informationen speichern. Ein `Dictionary` kennenlernen und damit Kleidungsstücke mit zusätzlichen Informationen wie Farbe oder Style verbinden. Die gespeicherten Informationen anzeigen und nach bestimmten Eigenschaften suchen. Die neuen Funktionen mit mehreren Kleidungsstücken testen.
 
-- [ ] Arbeitspaket 4: Outfit Planner verbessern und vollständig testen. Alle neuen Funktionen miteinander verbinden und den gesamten Outfit Planner testen. Mehrere Kleidungsstücke und Outfits erstellen, speichern und wieder laden. Fehler beheben, den Code übersichtlicher gestalten und kontrollieren, ob die gespeicherten Daten nach einem Neustart noch vorhanden sind.
+- [X] Arbeitspaket 4: Outfit Planner verbessern und vollständig testen. Alle neuen Funktionen miteinander verbinden und den gesamten Outfit Planner testen. Mehrere Kleidungsstücke und Outfits erstellen, speichern und wieder laden. Fehler beheben, den Code übersichtlicher gestalten und kontrollieren, ob die gespeicherten Daten nach einem Neustart noch vorhanden sind.
 
 
 
