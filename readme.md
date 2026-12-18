@@ -93,6 +93,17 @@ Heute habe ich gemerkt, dass das Escape Room auf HTML, CSS und Java viel zu fort
 
 - [X] Arbeitspaket 4: Outfit Planner verbessern und vollständig testen. Alle neuen Funktionen miteinander verbinden und den gesamten Outfit Planner testen. Mehrere Kleidungsstücke und Outfits erstellen, speichern und wieder laden. Fehler beheben, den Code übersichtlicher gestalten und kontrollieren, ob die gespeicherten Daten nach einem Neustart noch vorhanden sind.
 
+## Zusammenfassung
+Heute habe ich an meinem Ultimate Outfit Planner weitergearbeitet. Ich habe gelernt, wie man mit `int.TryParse()` falsche Eingaben überprüft und mit `static void` eigene Methoden erstellt, damit der Code übersichtlicher wird. Ausserdem habe ich ein `Dictionary` kennengelernt, mit dem ich Kleidungsstücken Farben und Styles zuordnen kann. Ich habe auch das Speichern und Laden dieser Informationen eingebaut und meinen Code erweitert. Als Nächstes muss ich noch alle Funktionen gründlich testen und mögliche Fehler beheben.
+
+## 8.01.2027
+- [ ] Arbeitspaket 1: Startmenü und ersten Raum programmieren. Ein neues C#-Konsolenprojekt in Visual Studio erstellen. Ein Startmenü mit den Optionen Spielen, Anleitung und Beenden programmieren. Anschliessend einen ersten Raum mit einer Tür, einem Schrank und einem Schreibtisch erstellen. Mit Console.WriteLine(), if, else und while arbeiten, damit der Spieler verschiedene Aktionen auswählen kann.
+
+- [ ] Arbeitspaket 2: Gegenstände und Inventar erstellen. Verschiedene Gegenstände wie einen Schlüssel und einen Zettel im Raum verstecken. Mit List<string> ein Inventar programmieren, in dem eingesammelte Gegenstände gespeichert werden. Dafür Add() und Contains() verwenden. Verhindern, dass Gegenstände mehrfach eingesammelt werden, und eine Funktion zum Anzeigen des Inventars erstellen.
+      
+- [ ] Arbeitspaket 3: Rätsel und verschlossene Türen programmieren. Ein Zahlenrätsel mit versteckten Hinweisen erstellen. Die Tür soll sich nur öffnen, wenn der Spieler den richtigen Code eingibt und den benötigten Schlüssel besitzt. Dafür if, else, && und int.TryParse() verwenden. Falsche Eingaben abfangen und erste eigene Methoden mit static void erstellen.
+      
+- [ ] Arbeitspaket 4: Zweiten Raum und Spielende programmieren. Einen zweiten Raum mit einem weiteren Rätsel erstellen und mit dem ersten Raum verbinden. Ein erfolgreiches Spielende programmieren, sobald alle Rätsel gelöst wurden. Den Spielstand mit File.WriteAllLines() und File.ReadAllLines() speichern und laden. Anschliessend das gesamte Spiel testen, Fehler beheben und kontrollieren, ob alles richtig funktioniert.
 
 
 
